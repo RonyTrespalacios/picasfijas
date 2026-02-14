@@ -1,0 +1,6 @@
+services:
+  unittests: 
+    build: .
+    command: pytest 
+    volumes:
+      - .:/app

@@ -1,2 +1,8 @@
 pytest
 pytest-cov
+fastapi
+uvicorn
+pytest-bdd
+jinja2
+playwright
+httpx
