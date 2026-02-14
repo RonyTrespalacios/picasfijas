@@ -23,30 +23,6 @@ PicasFilas/
 └── README.md
 ```
 
-## Requisitos
-
-- Python 3.11 o superior
-
-## Instalación local
-
-```bash
-pip install -r requirements.txt
-```
-
-## Ejecutar tests
-
-```bash
-python -m pytest tests/ -v
-```
-
-Con cobertura:
-
-```bash
-pytest tests/ -v --cov=src --cov-report=html
-```
-
-El reporte HTML se genera en `htmlcov/`.
-
 ## Docker
 
 Construir la imagen:
