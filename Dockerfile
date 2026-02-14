@@ -17,4 +17,5 @@ COPY tests/ ./tests/
 
 # Default command: run tests
 # CMD ["python", "-m", "pytest", "tests/", "-v"]
-CMD ["pytest", "--cov=src", "--cov-report=html", "--cov-report=xml"]
+# CMD ["pytest", "--cov=src", "--cov-report=html", "--cov-report=xml"]
+CMD ["pytest", "tests/", "-v", "--cov=src", "--cov-report=html", "--cov-report=xml"]
